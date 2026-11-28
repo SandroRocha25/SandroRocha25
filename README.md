@@ -58,12 +58,23 @@ I'm open to opportunities across different areas of technology.
 - **ULSTS** — IT Support and Systems Intern
 - **TechPlace** — IT Support and Hardware Intern
 
+
 ## Projects
+
+### 3DPrintHub — In Development
+A collaborative web platform for 3D printing, developed by dedicated frontend and backend teams.
+
+I'm part of the backend development team, contributing to the development of the platform.
+
+[Backend Repository](https://github.com/BrunoGoncalo101/3DPrintHub_BackEnd)
+
+### Other Projects
 
 - [Museu do Motor](https://github.com/SandroRocha25/museu_do_motor)
 - [Eventos](https://github.com/SandroRocha25/eventos)
 - Android Application — Kotlin
 - iOS Application — Swift (In development)
+
 
 ## Connect with me
 
